@@ -1,0 +1,86 @@
+{
+  "project_name": "Zyntra Tools",
+  "domain": "AI-powered SaaS platform for email writing",
+  "theme": "light",
+  "archetype": "Swiss & High-Contrast",
+  "archetype_description": "Authority, clarity, truth. Objective, rigid, functional. 95% of the UI should be monochrome with color used strictly to guide action. Perfect for a global tech brand.",
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F4F5F6",
+    "primary": "#0033FF",
+    "primary_hover": "#0022AA",
+    "text_main": "#050505",
+    "text_muted": "#555555",
+    "border": "#E5E5E5",
+    "accent_red": "#FF3B30",
+    "accent_blue": "#0033FF"
+  },
+  "typography": {
+    "headings_font": "Outfit",
+    "body_font": "IBM Plex Sans",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-light text-black",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-medium text-black",
+    "h3": "text-xl sm:text-2xl tracking-tight font-medium text-black",
+    "body": "text-base leading-relaxed text-[#555555]",
+    "overline": "text-xs tracking-[0.2em] uppercase text-[#555555] font-semibold"
+  },
+  "spacing_and_layout": {
+    "container_padding": "p-8 md:p-12 lg:p-16",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+    "radius": "rounded-sm"
+  },
+  "surfaces_and_borders": {
+    "dashboard_cards": "bg-white border border-gray-200 shadow-sm rounded-sm hover:-translate-y-1 hover:shadow-md transition-all duration-200",
+    "glassmorphism": "bg-white/70 backdrop-blur-xl border-b border-white/40 shadow-sm",
+    "buttons": "bg-black text-white hover:bg-gray-800 transition-colors font-medium rounded-sm px-6 py-2"
+  },
+  "motion_and_interactions": {
+    "hover_state": "Always explicitly set text color on hover. Use smooth transitions for transforms and opacity.",
+    "list_entrance": "Staggered fade and slight slide-up entrance for list items."
+  },
+  "icons_library": "lucide-react",
+  "components_strategy": {
+    "marketing": "Custom pure HTML + Tailwind CSS for layouts, heavy use of grids and overlapping elements.",
+    "dashboard": "Shadcn/UI components highly customized to match the strict Swiss, high-contrast monochrome look with sharp borders."
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.pexels.com/photos/1029622/pexels-photo-1029622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Clean white abstract architecture with sharp lines, representing structure and modern tech."
+    },
+    "feature_image": {
+      "url": "https://images.unsplash.com/photo-1727434032765-9c4df88b6e02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGJsdWUlMjBsaWdodCUyMGRpZ2l0YWwlMjBkYXRhfGVufDB8fHx8MTc3NTQ0OTY5NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract blue light representing digital data, AI processing, and speed."
+    },
+    "avatars": [
+      {
+        "url": "https://images.pexels.com/photos/6572210/pexels-photo-6572210.jpeg",
+        "description": "Professional confident businesswoman headshot"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4183527/pexels-photo-4183527.jpeg",
+        "description": "Professional black man in formal attire headshot"
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://images.unsplash.com/photo-1662052955098-042b46e60c2b?crop=entropy&cs=srgb&fm=jpg",
+        "description": "Abstract tech company logo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5620312/pexels-photo-5620312.jpeg",
+        "description": "Detailed grayscale Chrome laptop logo"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use 'Outfit' for all headings and 'IBM Plex Sans' for body text. Do not use generic fonts like Inter for headings.",
+    "Implement a clean, strict Swiss design. Rely on high contrast (black on white) and grid structures.",
+    "Keep border-radius minimal (e.g., rounded-sm) to maintain a rigid, authoritative enterprise feel.",
+    "Primary CTA should be black or the stark electric blue (#0033FF), avoiding gradients.",
+    "Ensure all interactive elements have a `data-testid` attribute (kebab-case, role-based).",
+    "In the dashboard, use cardless or minimal-border bento grids for high density.",
+    "For the marketing site, use the 'Grid Borders' look where the structural grid is visible.",
+    "Do NOT use HTML-based components for advanced user interactions. Use Shadcn components for dropdowns, calendars, and dialogs. Never use native HTML <select>."
+  ]
+}

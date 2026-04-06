@@ -385,25 +385,25 @@ async def get_email_history(request: Request):
 
 PLANS = [
     {
-        "plan_id": "free",
-        "name": "Free",
-        "price": 0,
-        "credits_per_month": 5,
-        "features": ["5 emails/month", "Basic templates", "Email history"]
-    },
-    {
-        "plan_id": "pro",
-        "name": "Pro",
-        "price": 900,  # $9 in cents
-        "credits_per_month": 100,
-        "features": ["100 emails/month", "All templates", "Priority support", "Email history"]
-    },
-    {
-        "plan_id": "business",
-        "name": "Business",
+        "plan_id": "basic",
+        "name": "Basic",
         "price": 2900,  # $29 in cents
+        "credits_per_month": 60,
+        "features": ["60 emails/month", "All templates", "Email history", "Basic support"]
+    },
+    {
+        "plan_id": "premium",
+        "name": "Premium",
+        "price": 5900,  # $59 in cents
+        "credits_per_month": 150,
+        "features": ["150 emails/month", "All templates", "Priority support", "Email history", "Advanced analytics"]
+    },
+    {
+        "plan_id": "premium_pro",
+        "name": "Premium Pro",
+        "price": 7900,  # $79 in cents
         "credits_per_month": -1,  # Unlimited
-        "features": ["Unlimited emails", "All templates", "Priority support", "API access", "Team features"]
+        "features": ["Unlimited emails", "All templates", "Priority support", "API access", "Team features", "Dedicated account manager"]
     }
 ]
 

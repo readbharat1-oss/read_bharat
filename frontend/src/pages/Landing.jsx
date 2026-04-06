@@ -181,22 +181,22 @@ export default function Landing() {
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
               {
-                name: "Free",
-                price: "0",
-                period: "forever",
-                features: ["5 emails/month", "Basic templates", "Email history"],
+                name: "Basic",
+                price: "29",
+                period: "month",
+                features: ["60 emails/month", "All templates", "Email history", "Basic support"],
                 popular: false
               },
               {
-                name: "Pro",
-                price: "9",
+                name: "Premium",
+                price: "59",
                 period: "month",
-                features: ["100 emails/month", "All templates", "Priority support", "Email history"],
+                features: ["150 emails/month", "All templates", "Priority support", "Advanced analytics"],
                 popular: true
               },
               {
-                name: "Business",
-                price: "29",
+                name: "Premium Pro",
+                price: "79",
                 period: "month",
                 features: ["Unlimited emails", "All templates", "Priority support", "API access", "Team features"],
                 popular: false

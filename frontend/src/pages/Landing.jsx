@@ -189,14 +189,14 @@ export default function Landing() {
               },
               {
                 name: "Pro",
-                price: "499",
+                price: "9",
                 period: "month",
                 features: ["100 emails/month", "All templates", "Priority support", "Email history"],
                 popular: true
               },
               {
                 name: "Business",
-                price: "1,499",
+                price: "29",
                 period: "month",
                 features: ["Unlimited emails", "All templates", "Priority support", "API access", "Team features"],
                 popular: false
@@ -213,7 +213,7 @@ export default function Landing() {
                 )}
                 <h3 className="font-outfit text-xl font-medium text-black mb-2">{plan.name}</h3>
                 <div className="mb-6">
-                  <span className="text-4xl font-outfit font-medium">₹{plan.price}</span>
+                  <span className="text-4xl font-outfit font-medium">${plan.price}</span>
                   <span className="text-[#555555]">/{plan.period}</span>
                 </div>
                 <ul className="space-y-3 mb-8">

@@ -112,9 +112,9 @@ export default function Pricing() {
   };
 
   const formatPrice = (price) => {
-    return new Intl.NumberFormat('en-IN', {
+    return new Intl.NumberFormat('en-US', {
       style: 'currency',
-      currency: 'INR',
+      currency: 'USD',
       minimumFractionDigits: 0
     }).format(price / 100);
   };
@@ -182,7 +182,7 @@ export default function Pricing() {
                   
                   <div className="mb-6">
                     <span className="font-outfit text-4xl font-medium text-black">
-                      {plan.price === 0 ? '₹0' : formatPrice(plan.price)}
+                      {plan.price === 0 ? '$0' : formatPrice(plan.price)}
                     </span>
                     <span className="text-[#555555]">/{plan.price === 0 ? 'forever' : 'month'}</span>
                   </div>

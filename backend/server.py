@@ -394,14 +394,14 @@ PLANS = [
     {
         "plan_id": "pro",
         "name": "Pro",
-        "price": 49900,  # ₹499 in paise
+        "price": 900,  # $9 in cents
         "credits_per_month": 100,
         "features": ["100 emails/month", "All templates", "Priority support", "Email history"]
     },
     {
         "plan_id": "business",
         "name": "Business",
-        "price": 149900,  # ₹1499 in paise
+        "price": 2900,  # $29 in cents
         "credits_per_month": -1,  # Unlimited
         "features": ["Unlimited emails", "All templates", "Priority support", "API access", "Team features"]
     }
@@ -445,7 +445,7 @@ async def create_subscription_order(request: Request):
     
     order = razorpay_client.order.create({
         "amount": plan["price"],
-        "currency": "INR",
+        "currency": "USD",
         "receipt": f"rcpt_{user['user_id'][:8]}",
         "payment_capture": 1
     })

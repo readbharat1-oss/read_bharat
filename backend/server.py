@@ -159,7 +159,7 @@ async def register(user_data: UserCreate, response: Response):
         "picture": None,
         "role": "user",
         "subscription_plan": "free",
-        "email_credits": 5,
+        "email_credits": 2,  # 2 free emails for everyone
         "created_at": datetime.now(timezone.utc)
     }
     
@@ -266,7 +266,7 @@ async def google_session(request: Request, response: Response):
             "password_hash": None,  # No password for OAuth users
             "role": "user",
             "subscription_plan": "free",
-            "email_credits": 5,
+            "email_credits": 2,  # 2 free emails for everyone
             "created_at": datetime.now(timezone.utc)
         }
         await db.users.insert_one(user)

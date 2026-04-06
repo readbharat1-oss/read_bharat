@@ -20,8 +20,6 @@ body {
   font-family: var(--font-ibm);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #FFFFFF;
-  color: var(--zyntra-black);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -55,6 +53,28 @@ code {
     --ring: 227 100% 50%;
     --radius: 0.25rem;
   }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 227 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 227 100% 60%;
+  }
 }
 
 @layer base {
@@ -73,16 +93,15 @@ code {
 }
 
 ::-webkit-scrollbar-track {
-  background: #F4F5F6;
+  @apply bg-muted;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #E5E5E5;
-  border-radius: 3px;
+  @apply bg-border rounded;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #CCCCCC;
+  @apply bg-muted-foreground/50;
 }
 
 /* Animation classes */
